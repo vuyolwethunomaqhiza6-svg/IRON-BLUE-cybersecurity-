@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IRON BLUE Cybersecurity</title>
+  <style>
+    :root {
+      --blue:#1F3C88;
+      --dark:#2E2E2E;
+      --light:#ffffff;
+      --muted:#f4f6fb;
+    }
+    * { box-sizing:border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { margin:0; color:var(--dark); background:var(--muted); }
+    header {
+      background: linear-gradient(135deg, var(--blue), #0f255a);
+      color:var(--light);
+      padding:48px 20px;
+      text-align:center;
+    }
+    header h1 { margin:0 0 10px; font-size:40px; }
+    header p { margin:0 auto 18px; max-width:760px; font-size:18px; }
+    .cta { background:var(--light); color:var(--blue); padding:12px 22px; border-radius:6px; display:inline-block; text-decoration:none; font-weight:bold; }
+    section { padding:40px 20px; max-width:1000px; margin:auto; }
+    h2 { color:var(--blue); margin-top:0; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+    .card {
+      background:var(--light);
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 8px 24px rgba(0,0,0,.06);
+    }
+    ul { padding-left:18px; }
+    footer {
+      background:#0f255a;
+      color:#cfd7ff;
+      padding:20px;
+      text-align:center;
+    }
+    .badge { display:inline-block; padding:6px 10px; border-radius:999px; background:#e7ecff; color:var(--blue); font-size:12px; font-weight:bold; }
+    .contact { background:var(--light); border-radius:10px; padding:24px; }
+    input, textarea {
+      width:100%; padding:12px; margin:8px 0 14px;
+      border-radius:6px; border:1px solid #d9def5;
+    }
+    button {
+      background:var(--blue); color:#fff; border:none;
+      padding:12px 18px; border-radius:6px; font-weight:bold; cursor:pointer;
+    }
+    @media (max-width:600px){
+      header h1{font-size:30px;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">Student-led • Ethical • Local</span>
+    <h1>IRON BLUE Cybersecurity</h1>
+    <p>Security you can understand. Protection you can trust.
+       We help individuals and small businesses stay safe online through prevention, education, and ethical cybersecurity.</p>
+    <a class="cta" href="#contact">Get Protected</a>
+  </header>
+
+  <section>
+    <h2>What We Do</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Device & Account Security</h3>
+        <ul>
+          <li>Laptop & phone protection</li>
+          <li>Password managers & 2FA</li>
+          <li>Malware & scam prevention</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Small Business Security</h3>
+        <ul>
+          <li>Email & cloud security</li>
+          <li>Phishing awareness</li>
+          <li>Basic risk guidance</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Education & Training</h3>
+        <ul>
+          <li>Cybersecurity workshops</li>
+          <li>Scam & phishing training</li>
+          <li>Simple, clear explanations</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why IRON BLUE</h2>
+    <div class="grid">
+      <div class="card"><strong>Clarity over jargon</strong><br/>We explain security in plain language.</div>
+      <div class="card"><strong>Ethical by design</strong><br/>Permission-based, responsible practices.</div>
+      <div class="card"><strong>Accessible pricing</strong><br/>Professional help without enterprise costs.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p>Tell us what you need help with and we’ll get back to you.</p>
+      <form onsubmit="event.preventDefault(); alert('Thanks! This demo form is ready to connect to email or WhatsApp.');">
+        <input placeholder="Your name" required />
+        <input placeholder="Email or phone" required />
+        <textarea placeholder="How can we help?" rows="4"></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p><small>Founder: Vuyolwethu Nomaqhiza • South Africa</small></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 IRON BLUE Cybersecurity • Security you can understand.
+  </footer>
+</body>
+</html>
